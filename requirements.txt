@@ -1,0 +1,9 @@
+anthropic>=0.25.0
+chromadb>=0.4.22
+sentence-transformers>=2.7.0
+click>=8.1.7
+rich>=13.7.1
+python-dotenv>=1.0.1
+tiktoken>=0.6.0
+pydantic>=2.6.4
+pydantic-settings>=2.2.1

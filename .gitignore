@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+~/.ops-agent/
+.chroma/
+chroma_data/
+*.log
+.DS_Store
